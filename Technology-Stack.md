@@ -1,4 +1,4 @@
-# Summary
+### Summary
 This technology stack is designed to streamline and accelerate modern web development, combining powerful tools and frameworks for both frontend and backend. At its core, it utilizes Node.js for a unified development environment, backed by the extensive npm ecosystem that speeds up development with pre-built modules. Next.js is the go-to framework, offering flexibility through features like file-based routing, hybrid rendering, and static regeneration, alongside built-in tools for SEO and internationalization. For styling, TailwindCSS enables rapid, responsive UI design with a utility-first approach, while GitHub Actions automates CI/CD workflows seamlessly within the GitHub ecosystem. Husky ensures consistent Git hooks for code quality checks, and TS-Standard enforces a uniform TypeScript style across the project. For testing, Cypress provides robust end-to-end testing with real-time feedback and easy integration into CI/CD pipelines. This stack is optimized for efficiency, performance, and scalability, making it ideal for developing high-quality web applications and sites.
 
 # Environment
