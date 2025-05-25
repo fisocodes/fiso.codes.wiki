@@ -55,3 +55,13 @@ Husky is a tool that simplifies managing Git hooks in your project. It automates
 * **CLI with Useful Flags:** Includes a command-line interface that supports multiple flags.
 * **Unified Code Style Enforcement:d** By following a strict opinionated style, helps maintain a consistent codebase across all contributors. This uniformity can reduce misunderstandings and simplify code reviews.
 * **Seamless Integration into Modern Workflows:** Can be easily integrated with editor tooling, pre-commit hooks (via tools like Husky), and continuous integration pipelines, which ensures that code quality is maintained at every step.
+
+# Internationalization
+### Next-Intl
+
+Next-Intl is a library designed specifically for managing internationalization (i18n) in Next.js applications. It offers a well-integrated, type-safe solution that leverages modern Next.js features such as the App Router and Server Components.
+
+* **ICU Message Syntax:** Allows you to write complex messages using ICU syntax. This means you can easily support interpolation, pluralization (cardinal and ordinal), enum-based label selection, and even rich text formatting—all of which are essential for language nuances.
+* **Date, Time, and Number Formatting:** The library provides out-of-the-box utilities to format dates, times, and numbers according to the locale. It abstracts the server/client differences (such as time zone issues) so that your formatted output is consistent and accurate.
+* **Next.js-Native Integration:** The library is designed to leverage Next.js features fully. It works seamlessly with the Next.js App Router, Server Components, and static rendering, ensuring that your internationalized pages load quickly and function reliably in both SSR and SSG scenarios.
+* **Internationalized Routing Support:** Beyond just translating content, can help with internationalized routing. This means you can provide unique, localized pathnames per language, which is beneficial for both user experience and SEO.
