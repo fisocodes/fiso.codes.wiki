@@ -21,3 +21,26 @@ Tailwind CSS is a utility-first CSS framework that takes a different approach: i
 * **Extensive State Variants:** Includes variants for common user interaction states. You can style components differently based on user actions without writing extra CSS.
 * **Customization Through Configuration:** Allows you to define your design system. You can customize colors, fonts, spacing, breakpoints, and more. This ensures that the CSS generated aligns perfectly with your branding and design guidelines..
 * **Rapid Development and Consistency:** Drastically reduces the time you spend writing custom CSS while ensuring your design remains consistent component by component.
+
+# CI/CD
+### GitHub Actions
+GitHub Actions stands out as a powerful, flexible, and fully integrated platform for automating your development lifecycle—from code commits to production deployments.
+
+* **Event-Driven Automation:** Can be triggered by a variety of events such as pushes, pull requests, issue comments, schedule events, and even repository dispatch events. This makes it easy to automate tasks as soon as code changes or other specified activities occur.
+* **YAML-Based Workflow Configuration:** Workflows are defined using YAML files. This approach offers clear, version-controlled, and human-readable configurations for your automation pipelines.
+* **Multi-Platform Support:** Execute workflows on different operating systems—including Linux, macOS, and Windows using GitHub hosted runners or your own self-hosted runners. This is particularly useful when testing across multiple environments.
+* **Rich Ecosystem with Marketplace Integrations:** Benefits from a vibrant ecosystem. The GitHub Marketplace offers an extensive range of pre-built actions for common tasks (e.g., deployments, linting, testing, notifications) that can be easily integrated into your workflows.
+* **Artifact Storage and Caching:** Workflows can store build artifacts and cache dependencies, which can help optimize build times and reduce redundancy across jobs.
+* **Secure Secrets Management:** Allows you to store sensitive data (API keys, tokens, credentials) securely in the repository’s secrets, making them accessible during workflow runs without revealing sensitive information in your code.
+* **Native Integration:** Is built directly into GitHub, meaning you don’t need to set up or manage a separate CI/CD platform. This native integration streamlines setup, configuration, and monitoring directly from your GitHub repository.
+* **Cost-Effective:** Offers generous free minutes for public repositories (and competitive plans for private projects), reducing the need for expensive external CI/CD infrastructure. Moreover, the convenience of an integrated tool can lead to significant time savings in managing workflows.
+
+# Git
+### Husky
+Husky is a tool that simplifies managing Git hooks in your project. It automates the installation and configuration of hooks ensuring that code quality checks run automatically during your Git workflow.
+
+* **Automated Git Hook Management:** Streamlines the process of setting up Git hooks by automatically installing and managing them in your repository’s .git/hooks directory. This ensures hooks are consistently applied across all environments when the package is installed.
+* **Broad Hook Support:** It supports a wide range of Git hooks. And others This enables you to intercept various stages of the Git workflow to run custom scripts or validations.
+* **Zero Configuration on CI:** Once set up, Husky works seamlessly in both local development and continuous integration (CI) environments, ensuring that the same pre-commit or pre-push checks are performed regardless of where your code runs.
+* **Enhanced Code Quality:** By automating tasks like linting, testing, or commit message validation via Git hooks, Husky helps catch errors early in the development process. This leads to a cleaner, more maintainable codebase.
+* **Improved Workflow Consistency:** Your Git workflow is standardized across your project. This uniformity means you can rely on hooks to enforce best practices, making code reviews and collaboration smoother.
