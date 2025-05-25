@@ -44,3 +44,14 @@ Husky is a tool that simplifies managing Git hooks in your project. It automates
 * **Zero Configuration on CI:** Once set up, Husky works seamlessly in both local development and continuous integration (CI) environments, ensuring that the same pre-commit or pre-push checks are performed regardless of where your code runs.
 * **Enhanced Code Quality:** By automating tasks like linting, testing, or commit message validation via Git hooks, Husky helps catch errors early in the development process. This leads to a cleaner, more maintainable codebase.
 * **Improved Workflow Consistency:** Your Git workflow is standardized across your project. This uniformity means you can rely on hooks to enforce best practices, making code reviews and collaboration smoother.
+
+# Formatting
+### TS-Standard
+
+* **Opinionated Style Guide for TypeScript:** Enforces a defined set of rules inspired by StandardJS. It provides a consistent coding style specifically tailored for TypeScript, reducing the debate on style choices.
+* **All-in-One Tool:** Combines linting, style enforcement, and automatic fixing, there’s no need to manually integrate multiple tools. This leads to a less fragmented development setup.
+* **Type-Aware Linting:** By leveraging your TypeScript configuration, it offers linting that’s aware of type information. This allows for more accurate and contextually relevant lint rules across your codebase.
+* **Zero-Configuration Experience:** Is designed for minimal setup. Out of the box, it comes pre-configured with sensible defaults, so you can just install and run it without wading through a complex configuration process.
+* **CLI with Useful Flags:** Includes a command-line interface that supports multiple flags.
+* **Unified Code Style Enforcement:d** By following a strict opinionated style, helps maintain a consistent codebase across all contributors. This uniformity can reduce misunderstandings and simplify code reviews.
+* **Seamless Integration into Modern Workflows:** Can be easily integrated with editor tooling, pre-commit hooks (via tools like Husky), and continuous integration pipelines, which ensures that code quality is maintained at every step.
