@@ -1,5 +1,5 @@
 # Environment
-### Node.JS
+### [Node.JS](https://nodejs.org/)
 
 * **Rich Ecosystem with NPM:** The extensive Node Package Manager (npm) ecosystem provides access to thousands of libraries and modules, speeding up development and enabling a plug-and-play approach to adding features.
 * **Unified Development Stack:** Developers benefit from writing both client and server-side code, reducing context switching and streamlining development.
@@ -7,7 +7,7 @@
 * **Active Community and Continuous Improvements:** The vibrant community means regular updates, a large pool of tutorials, and strong support channels, all of which contribute to rapid troubleshooting and ongoing enhancements.
 
 # Framework
-### Next.JS
+### [Next.JS](https://nextjs.org/)
 Next.JS packs a rich set of features that make it highly flexible and efficient for building React applications.
 
 * **File-Based Routing:** Automatically creates routes based on the structure of files in the /app directory. This means you can easily set up dynamic and nested routes just by adding thoughtfully named files and folders.
@@ -21,7 +21,7 @@ Next.JS packs a rich set of features that make it highly flexible and efficient 
 * **Metadata API for SEO:** Enhances SEO with a first-class metadata API built into the App Router. This feature lets you define and manage meta tags, titles, and descriptions at the route or layout level, ensuring a consistent approach to SEO across your application.
 
 # Styling
-### TailwindCSS
+### [TailwindCSS](https://tailwindcss.com/)
 Tailwind CSS is a utility-first CSS framework that takes a different approach: instead of writing custom CSS classes for your design, you compose your UI directly in your markup using pre-defined utility classes.
 
 * **Utility-First Approach:** Provides a comprehensive set of low-level utility classes that enable you to style elements directly in your HTML or JSX. This allows for rapid UI development without writing custom CSS for every case.
@@ -31,7 +31,7 @@ Tailwind CSS is a utility-first CSS framework that takes a different approach: i
 * **Rapid Development and Consistency:** Drastically reduces the time you spend writing custom CSS while ensuring your design remains consistent component by component.
 
 # CI/CD
-### GitHub Actions
+### [Github Actions](https://github.com/features/actions)
 GitHub Actions stands out as a powerful, flexible, and fully integrated platform for automating your development lifecycle—from code commits to production deployments.
 
 * **Event-Driven Automation:** Can be triggered by a variety of events such as pushes, pull requests, issue comments, schedule events, and even repository dispatch events. This makes it easy to automate tasks as soon as code changes or other specified activities occur.
@@ -44,7 +44,7 @@ GitHub Actions stands out as a powerful, flexible, and fully integrated platform
 * **Cost-Effective:** Offers generous free minutes for public repositories (and competitive plans for private projects), reducing the need for expensive external CI/CD infrastructure. Moreover, the convenience of an integrated tool can lead to significant time savings in managing workflows.
 
 # Git
-### Husky
+### [Husky](https://typicode.github.io/husky/)
 Husky is a tool that simplifies managing Git hooks in your project. It automates the installation and configuration of hooks ensuring that code quality checks run automatically during your Git workflow.
 
 * **Automated Git Hook Management:** Streamlines the process of setting up Git hooks by automatically installing and managing them in your repository’s .git/hooks directory. This ensures hooks are consistently applied across all environments when the package is installed.
@@ -54,7 +54,7 @@ Husky is a tool that simplifies managing Git hooks in your project. It automates
 * **Improved Workflow Consistency:** Your Git workflow is standardized across your project. This uniformity means you can rely on hooks to enforce best practices, making code reviews and collaboration smoother.
 
 # Formatting
-### TS-Standard
+### [TS-Standard](https://github.com/standard/ts-standard)
 ts-standard is an opinionated linter and formatter tailored for TypeScript projects. It provides a zero-configuration setup that enforces a consistent code style and catches common errors.
 
 * **Opinionated Style Guide for TypeScript:** Enforces a defined set of rules inspired by StandardJS. It provides a consistent coding style specifically tailored for TypeScript, reducing the debate on style choices.
@@ -66,7 +66,7 @@ ts-standard is an opinionated linter and formatter tailored for TypeScript proje
 * **Seamless Integration into Modern Workflows:** Can be easily integrated with editor tooling, pre-commit hooks (via tools like Husky), and continuous integration pipelines, which ensures that code quality is maintained at every step.
 
 # Internationalization
-### Next-Intl
+### [Next-Intl](https://next-intl.dev/)
 Next-Intl is a library designed specifically for managing internationalization (i18n) in Next.js applications. It offers a well-integrated, type-safe solution that leverages modern Next.js features such as the App Router and Server Components.
 
 * **ICU Message Syntax:** Allows you to write complex messages using ICU syntax. This means you can easily support interpolation, pluralization (cardinal and ordinal), enum-based label selection, and even rich text formatting—all of which are essential for language nuances.
@@ -75,7 +75,7 @@ Next-Intl is a library designed specifically for managing internationalization (
 * **Internationalized Routing Support:** Beyond just translating content, can help with internationalized routing. This means you can provide unique, localized pathnames per language, which is beneficial for both user experience and SEO.
 
 # Testing
-### Cypress
+### [Cypress](https://www.cypress.io/)
 Cypress is a powerful end-to-end testing framework designed for web applications. It runs directly in the browser. Its developer-friendly API and quick setup make it a popular choice for creating robust, maintainable tests that simulate real user interactions.
 
 * **Automatic Waiting and Retries:** One of Cypress’s standout features is its built-in automatic waiting mechanism. It waits for elements to exist and DOM updates to complete before executing assertions, which means you rarely need to add manual waits.
