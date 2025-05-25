@@ -47,6 +47,7 @@ Husky is a tool that simplifies managing Git hooks in your project. It automates
 
 # Formatting
 ### TS-Standard
+ts-standard is an opinionated linter and formatter tailored for TypeScript projects. It provides a zero-configuration setup that enforces a consistent code style and catches common errors.
 
 * **Opinionated Style Guide for TypeScript:** Enforces a defined set of rules inspired by StandardJS. It provides a consistent coding style specifically tailored for TypeScript, reducing the debate on style choices.
 * **All-in-One Tool:** Combines linting, style enforcement, and automatic fixing, there’s no need to manually integrate multiple tools. This leads to a less fragmented development setup.
