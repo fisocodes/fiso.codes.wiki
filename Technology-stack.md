@@ -58,10 +58,19 @@ Husky is a tool that simplifies managing Git hooks in your project. It automates
 
 # Internationalization
 ### Next-Intl
-
 Next-Intl is a library designed specifically for managing internationalization (i18n) in Next.js applications. It offers a well-integrated, type-safe solution that leverages modern Next.js features such as the App Router and Server Components.
 
 * **ICU Message Syntax:** Allows you to write complex messages using ICU syntax. This means you can easily support interpolation, pluralization (cardinal and ordinal), enum-based label selection, and even rich text formatting—all of which are essential for language nuances.
 * **Date, Time, and Number Formatting:** The library provides out-of-the-box utilities to format dates, times, and numbers according to the locale. It abstracts the server/client differences (such as time zone issues) so that your formatted output is consistent and accurate.
 * **Next.js-Native Integration:** The library is designed to leverage Next.js features fully. It works seamlessly with the Next.js App Router, Server Components, and static rendering, ensuring that your internationalized pages load quickly and function reliably in both SSR and SSG scenarios.
 * **Internationalized Routing Support:** Beyond just translating content, can help with internationalized routing. This means you can provide unique, localized pathnames per language, which is beneficial for both user experience and SEO.
+
+# Testing
+### Cypress
+Cypress is a powerful end-to-end testing framework designed for web applications. It runs directly in the browser. Its developer-friendly API and quick setup make it a popular choice for creating robust, maintainable tests that simulate real user interactions.
+
+* **Automatic Waiting and Retries:** One of Cypress’s standout features is its built-in automatic waiting mechanism. It waits for elements to exist and DOM updates to complete before executing assertions, which means you rarely need to add manual waits.
+* **Real-Time Reloading:** When you modify your tests or application code, automatically reloads the tests, providing immediate feedback and accelerating the debugging process.
+* **Built-In Assertions and Rich API:** Comes with a comprehensive set of built-in assertions that help you validate UI components, API responses, and more. Its expressive API makes it straightforward to write clear, effective tests.
+* **Seamless CI/CD Integration:** Integrates easily with CI/CD pipelines (using providers like GitHub Actions). Its CLI allows you to run tests headlessly, making it ideal for continuous testing.
+* **Quick Setup and Ease of Use:** Has a straightforward installation process and requires minimal configuration to start writing tests. This ease of onboarding is particularly valuable for teams looking to adopt testing quickly.
