@@ -1,6 +1,6 @@
-# Technology stack
+# Framework
 
-### Framework (**Next.JS**)
+### Next.JS
 Next.JS packs a rich set of features that make it highly flexible and efficient for building React applications. Here’s a detailed list of its key capabilities:
 
 * **File-Based Routing:** Automatically creates routes based on the structure of files in the /app directory. This means you can easily set up dynamic and nested routes just by adding thoughtfully named files and folders.
