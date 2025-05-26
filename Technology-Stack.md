@@ -3,6 +3,7 @@ This technology stack is designed to streamline and accelerate modern web develo
 
 # Environment
 ### [Node.JS](https://nodejs.org/)
+Widely used for building high-performance applications, especially those that require real-time interaction or handle a lot of concurrent requests.
 
 * **Rich Ecosystem with NPM:** The extensive Node Package Manager (npm) ecosystem provides access to thousands of libraries and modules, speeding up development and enabling a plug-and-play approach to adding features.
 * **Unified Development Stack:** Developers benefit from writing both client and server-side code, reducing context switching and streamlining development.
