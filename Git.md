@@ -19,10 +19,28 @@ where _SCOPE_ is always written in **lower case** and can be any of this options
 * **format** Setting code with standard style/format.
 * **fix** For fixing not critical bugs.
 * **hotfix** For fixing critical bugs.
+* **documentation** For updating or adding documentation, for example README.
 
 and _ISSUE NUMBER_ is the number of project's task on GitHub.
 
 ## Committing
+
+Always have **one** commit, squash if needed.
+
+### Commit message convention
+
+Commit messages **must** have the following structure:
+
+_TYPE: MESSAGE._
+
+where _TYPE_ is always written in **UPPER CASE** and can be any of this options only:
+
+* **FEATURE** For new features or functionalities.
+* **REFACTOR** When files, variables, constants and/or classes must be renamed.
+* **FORMAT** Setting code with standard style/format.
+* **FIX** For fixing not critical bugs.
+* **HOTFIX** For fixing critical bugs.
+* **DOCUMENTATION** For updating or adding documentation, for example README.
 
 ## Fetching and push
 
