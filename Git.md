@@ -44,6 +44,13 @@ where _TYPE_ is always written in **UPPER CASE** and can be any of this options 
 
 ## Fetching and push
 
+Always update your branch with the most recent changes. To keep your branch up to date follow the steps below:
+
+1. Fetch to see the latest changes from remote.
+2. Pull the base branch (`development` or `main`) to update your local.
+3. **Rebase** your working branch onto the base branch.
+4. Push or force push to update the remote of your working branch.
+
 ## Pull requests
 
 ## Mergin
