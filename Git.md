@@ -53,4 +53,13 @@ Always update your branch with the most recent changes. To keep your branch up t
 
 ## Pull requests
 
+Always follow the guidelines when making a new pull request. Stick to the following checklist.
+
+* Name the PR after the task with the format _[ISSUE NUMBER] ISSUE NAME_.
+* Add a small description of what you worked on.
+* Make sure you removed unnecessary comments and test logs.
+* Check that the code is formatted correctly.
+* Double check that the branch is up to date and **rebased** (not merged).
+* Add test instructions.
+
 ## Mergin
