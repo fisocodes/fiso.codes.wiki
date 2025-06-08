@@ -1,5 +1,20 @@
 ## Workflow
 
+Git workflow refers to the process of managing code changes using Git, a popular version control system. Here’s a brief breakdown of a typical Git workflow:
+
+1. **Clone or initialize a repository** Developers either clone an existing Git repository or initialize a new one (git init).
+
+2. **Create a feature branch** Work on a separate branch to develop new features (git checkout -b new-feature).
+
+3. **Make changes and commit** Modify files, stage them (git add .), and commit (git commit -m "Description of changes").
+
+4. **Push to remote repository** Send changes to a shared repository (git push origin new-feature).
+
+5. **Open a pull request (PR)** Request a review of changes before merging into the main branch.
+
+6. **Merge and deploy** Once approved, the feature branch gets merged (git merge new-feature), followed by deployment.
+
+This workflow keeps code organized, minimizes conflicts, and improves collaboration.
 
 ## Branching
 The base branch is named `main`. All deployments come from this branch.
