@@ -63,3 +63,8 @@ Always follow the guidelines when making a new pull request. Stick to the follow
 * Add test instructions.
 
 ## Mergin
+
+After changes have been tested, approved and followed the PR checklist do the steps below:
+
+1. Rebase and merge branch.
+2. Delete branch on remote.
