@@ -16,6 +16,8 @@ https://cydstumpel.nl/
 
 https://maxwellmarra.com/
 
+Oxanium font
+
 https://dmurthykumar.com/
 
 https://albyhong.com/
