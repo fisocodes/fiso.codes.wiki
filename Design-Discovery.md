@@ -16,10 +16,11 @@ https://cydstumpel.nl/
 
 https://maxwellmarra.com/
 
-Oxanium font
-
 https://dmurthykumar.com/
 
 https://albyhong.com/
 
 https://copyfol.io/v/bhamilton
+
+Oxanium font for headings and ui
+Montserrat font for regular text
