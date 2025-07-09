@@ -1,26 +1,93 @@
-https://www.lauren-waller.com/
+## https://www.lauren-waller.com/
+### Appealing:
+- Minimalist
+- Transition between pages
+- Contact page has brief description, skills and experience
+- Links to social media
 
-https://mattfarley.ca/
+### Drawbacks:
+- Home is too minimal
+- Self portrait
 
-https://olaolu.dev/
+## https://mattfarley.ca/
+### Appealing:
+- Testimonials
+- Companies collaboration
+- Experience and skills
 
-https://www.codewonders.dev/
+### Drawbacks
+- Design too generic
+- Too much contrast
 
-https://www.rammaheshwari.com/
+## https://olaolu.dev/
+### Appealing:
+- Borderless sections
+- Resume in website
+- Simple animations in headers
+- Social media links
 
-https://www.adhamdannaway.com/
+### Drawbacks:
+- Too much contrast
+- Self portrait
 
-https://www.seanhalpin.xyz/
+## https://www.codewonders.dev/
+### Appealing:
+- Minimalist
+- Projects grid
 
-https://cydstumpel.nl/
+### Drawbacks:
+- Constant animations
+- Gradients
 
-https://maxwellmarra.com/
+## https://www.rammaheshwari.com/
+### Appealing:
+- Colour scheme
+- Buttons interaction
+- Social media and GitHub
 
-https://dmurthykumar.com/
+### Drawbacks:
+- Projects list with laptop frames
 
-https://albyhong.com/
+## https://www.adhamdannaway.com/
+### Appealing:
+- Colour scheme
+- Shadows
 
-https://copyfol.io/v/bhamilton
+### Drawbacks
+- Design feels like an app instead of a website
+
+## https://www.seanhalpin.xyz/
+### Appealing:
+- Flat design
+- Animated gradient background
+- Soft transitions
+
+### Drawbacks:
+- Design feels a bit childish
+
+## https://cydstumpel.nl/
+### Appealing:
+- Flat design
+
+### Drawbacks:
+- Scroll animations
+- Too much content
+
+## https://maxwellmarra.com/
+### Appealing:
+- Minimalist
+- Colour scheme
+
+### Drawbacks:
+- Design resembles an online shop
+- Resume opens in a different tab
+
+## https://dmurthykumar.com/
+### Appealing:
+- Minimalist
+
+### Drawbacks:
+- Not enough sections
 
 Oxanium font for headings and ui
 Montserrat font for regular text
