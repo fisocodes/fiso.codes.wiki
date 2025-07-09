@@ -89,5 +89,6 @@
 ### Drawbacks:
 - Not enough sections
 
-Oxanium font for headings and ui
-Montserrat font for regular text
+## Google Fonts
+- Oxanium font for headings and ui
+- Montserrat font for regular text
